@@ -41,7 +41,7 @@ function StarIcon({ className }: { className?: string }) {
 
 const slides = [
   {
-    src: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1785290132/hero_image_lxzfvf.png',
+    src: 'https://res.cloudinary.com/dj7bot2uc/image/upload/v1796118082/PILATES_HOMEPAGE_aqlfo9.webp',
     alt: 'R3BOOT Pilates studio, clients on reformer machines beneath the Rebuild. Recover. wall',
     position: 'object-center sm:object-[30%_center]',
   },
